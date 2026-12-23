@@ -1,6 +1,6 @@
 # Diwali-Sales-Analysis
 An exploratory data analysis project using Python to examine Diwali sales data, clean missing or inconsistent records, and identify key customer demographics and purchasing patterns.
-Project Overview
+   Project Overview
 This project explores retail sales during the Diwali season to answer questions such as:
  * Which age groups and genders generate the highest order volume and revenue?
  * Which states, occupations, and marital statuses contribute most to sales?
